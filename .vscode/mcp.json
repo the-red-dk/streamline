@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"my-mcp-server-ccb1e56f": {
+			"url": "Implement this design from Figma. @https://www.figma.com/design/WjVW0VMSRi8H3Mk9EhLxg1/Untitled?node-id=1-2&m=dev",
+			"type": "http"
+		},
+		"my-mcp-server-6e8686f9": {
+			"url": "Implement this design from Figma. @https://www.figma.com/design/WjVW0VMSRi8H3Mk9EhLxg1/Untitled?node-id=1-2&m=dev",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

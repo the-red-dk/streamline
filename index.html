@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Streamline - Autonomous CI/CD Healing Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Lato:wght@100;300;400;700;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR (fixed, y=50) ===== -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <button class="hamburger" aria-label="Menu">
+          <svg width="30" height="21" viewBox="0 0 30 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M27.96 16.3H1.88C0.84 16.3 0 17.14 0 18.18C0 19.22 0.84 20.05 1.88 20.05H27.96C29 20.05 29.84 19.22 29.84 18.18C29.84 17.14 29 16.3 27.96 16.3ZM27.96 8.15H1.88C0.84 8.15 0 8.99 0 10.03C0 11.06 0.84 11.9 1.88 11.9H27.96C29 11.9 29.84 11.06 29.84 10.03C29.84 8.99 29 8.15 27.96 8.15ZM27.96 0H1.88C0.84 0 0 0.84 0 1.88C0 2.91 0.84 3.75 1.88 3.75H27.96C29 3.75 29.84 2.91 29.84 1.88C29.84 0.84 29 0 27.96 0Z" fill="url(#hamburgerGrad)"/>
+            <defs>
+              <linearGradient id="hamburgerGrad" x1="1" y1="0" x2="16" y2="14" gradientUnits="userSpaceOnUse">
+                <stop stop-color="white"/>
+                <stop offset="1" stop-color="#999"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </button>
+        <span class="nav-link">Home</span>
+      </div>
+      <div class="nav-right">
+        <a href="#demo" class="nav-link">Demo</a>
+        <a href="#functionality" class="nav-link">Functionality</a>
+        <a href="#about" class="nav-link">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO (title at y=389, line at y=812, scroll at y=850) ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text" aria-hidden="true">CI / CD</div>
+    <img class="hero-deco-left" src="https://api.builder.io/api/v1/image/assets/TEMP/56e03b7e7aac7d86b57748822d2cb1fd6d7bbb18?width=637" alt="" loading="lazy">
+    <img class="hero-deco-right" src="https://api.builder.io/api/v1/image/assets/TEMP/9d198868962e852ba2660776d4b8ab4fe12824bc?width=417" alt="" loading="lazy">
+
+    <div class="hero-spacer-top"></div>
+    <div class="hero-content">
+      <h1 class="hero-title gradient-text">STREAMLINE</h1>
+      <p class="hero-subtitle gradient-text">AN AUTONOMOUS CI/CD HEALING AGENT</p>
+    </div>
+    <div class="hero-line"></div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <img src="https://api.builder.io/api/v1/image/assets/TEMP/d04906e8dfdb5c4c9b12726fb389357650dbf088?width=269" alt="Scroll down" class="scroll-icon">
+    </a>
+  </section>
+
+  <!-- ===== PROBLEM (y=1284, h=342) ===== -->
+  <section class="problem-section" id="about">
+    <div class="problem-content">
+      <p class="problem-text">
+        Modern software development relies <span class="highlight-badge">heavily</span> on CI/CD pipelines.
+        However, these pipelines frequently fail due to various issues including code quality issues, logic bugs, syntax errors, type errors, and integration issues between multiple files.
+      </p>
+      <p class="problem-text">
+        Developers spend <span class="highlight-badge">40–60%</span> of their time debugging these failures instead of building new features. This challenge tasks you to build an agent that can autonomously detect, fix, and verify code issues.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION LINE (y=812 area, left-aligned) ===== -->
+  <div class="section-line section-line-left"></div>
+
+  <!-- ===== WAVES BG (y=1828, h=458) ===== -->
+  <div class="decorative-waves">
+    <img src="https://api.builder.io/api/v1/image/assets/TEMP/f915ee56b55e1f0667fc8ca3b740dd965648eb83?width=2880" alt="" class="waves-img" loading="lazy">
+  </div>
+
+  <!-- ===== TAGLINE (y=1997) — sits visually over the waves ===== -->
+  <section class="tagline-section">
+    <h2 class="tagline gradient-text">That's where we come in!</h2>
+  </section>
+
+  <!-- ===== PRESENTING (y=2573) ===== -->
+  <section class="presenting-section" id="functionality">
+    <div class="noise-overlay noise-overlay-1"></div>
+    <div class="noise-overlay noise-overlay-2"></div>
+    <div class="presenting-content">
+      <span class="presenting-label gradient-text">PRESENTING</span>
+      <h2 class="presenting-title gradient-text">STREAMLINE</h2>
+      <p class="presenting-subtitle gradient-text">YOUR SOLUTION TO AUTOMATING<br>CONTINUOUS INTEGRATION &amp; CONTINUOUS DEVELOPMENT</p>
+    </div>
+  </section>
+
+  <!-- ===== FORM (y=2925, h=734) ===== -->
+  <section class="form-section" id="demo">
+    <div class="form-card">
+      <div class="form-inner">
+        <!-- Team Name (top: 0 relative to inner) -->
+        <div class="form-team-name-wrapper">
+          <input type="text" placeholder="Enter Your Team Name:" class="input-team-name" id="teamName">
+          <div class="team-name-underline"></div>
+        </div>
+
+        <!-- Member fields (top: 109 relative to inner, each 61px h, gaps: 85, 171, 256 from top) -->
+        <div class="form-fields">
+          <div class="form-field">
+            <input type="text" placeholder="Enter your team leader name:" id="leaderName">
+          </div>
+          <div class="form-field">
+            <input type="text" placeholder="Enter your team member 1 name:" id="member1">
+          </div>
+          <div class="form-field">
+            <input type="text" placeholder="Enter your team member 2 name:" id="member2">
+          </div>
+          <div class="form-field">
+            <input type="text" placeholder="Enter your team member 3 name:" id="member3">
+          </div>
+        </div>
+
+        <!-- GitHub URL (top: 458 relative to inner) -->
+        <div class="github-url-row">
+          <div class="github-icon-box">
+            <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18.37 0C8.22 0 0 8.22 0 18.37C0 26.48 5.26 33.38 12.57 35.82C13.49 35.98 13.84 35.42 13.84 34.94V31.31C8.71 32.41 7.65 28.97 7.65 28.97C6.82 26.88 5.59 26.39 5.59 26.39C3.87 25.25 5.7 25.27 5.7 25.27C7.6 25.4 8.58 27.25 8.58 27.25C10.24 30.15 12.86 29.31 13.89 28.83C14.06 27.62 14.57 26.79 15.12 26.32C11.07 25.84 6.84 24.28 6.84 17.28C6.84 15.29 7.54 13.66 8.67 12.39C8.44 11.91 7.82 10.08 8.89 7.57C8.89 7.57 10.47 7.05 13.98 9.21C15.5 8.78 17.13 8.56 18.75 8.56C20.37 8.56 22 8.78 23.52 9.21C27.03 7.05 28.61 7.57 28.61 7.57C29.68 10.08 29.06 11.91 28.83 12.39C29.96 13.66 30.66 15.29 30.66 17.28C30.66 24.3 26.42 25.84 22.36 26.31C23.05 26.89 23.65 28.06 23.65 29.84V34.94C23.65 35.42 24 35.99 24.93 35.82C32.24 33.38 37.5 26.48 37.5 18.37C37.5 8.22 29.28 0 19.13 0H18.37Z" fill="white"/>
+            </svg>
+          </div>
+          <div class="github-url-inner">
+            <input type="url" placeholder="Enter your github url:" class="github-url-input" id="githubUrl">
+          </div>
+          <button class="github-arrow-btn" aria-label="Open URL">
+            <svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path opacity="0.7" d="M20 18.5L19.97 7.65C19.96 7.44 19.91 7.24 19.83 7.06C19.67 6.68 19.37 6.39 19 6.23C18.82 6.15 18.62 6.1 18.41 6.09L7.56 6.02C6.73 6.02 6.03 6.71 6.03 7.55C6.03 8.39 6.7 9.1 7.58 9.1L14.73 9.14L6.55 17.33C5.97 17.9 5.97 18.82 6.56 19.5C7.16 20.17 8.06 20.17 8.73 19.51L16.92 11.33L16.96 18.48C16.96 19.32 17.63 20.03 18.51 20.03C19.39 20.03 20.04 19.34 20 18.5Z" fill="white"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Divider dot (top: 442 relative, center) -->
+        <div class="form-divider-line"></div>
+      </div>
+
+      <!-- Submit (top: 617 relative to card, or top:60+532+25=617) -->
+      <button class="submit-btn" id="submitBtn">Submit</button>
+    </div>
+  </section>
+
+  <!-- ===== CTA (GET STARTED at y=3729, LOGIN at y=3825) ===== -->
+  <section class="cta-section">
+    <div class="btn-get-started-wrap">
+      <button class="btn-get-started">
+        <span class="btn-gs-text">GET STARTED</span>
+        <div class="btn-gs-arrow">
+          <svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path opacity="0.7" d="M20 18.5L19.97 7.65C19.96 7.44 19.91 7.24 19.83 7.06C19.67 6.68 19.37 6.39 19 6.23C18.82 6.15 18.62 6.1 18.41 6.09L7.56 6.02C6.73 6.02 6.03 6.71 6.03 7.55C6.03 8.39 6.7 9.1 7.58 9.1L14.73 9.14L6.55 17.33C5.97 17.9 5.97 18.82 6.56 19.5C7.16 20.17 8.06 20.17 8.73 19.51L16.92 11.33L16.96 18.48C16.96 19.32 17.63 20.03 18.51 20.03C19.39 20.03 20.04 19.34 20 18.5Z" fill="white"/>
+          </svg>
+        </div>
+      </button>
+    </div>
+    <div class="cta-divider"></div>
+    <button class="btn-login-github">
+      <span>LOGIN WITH</span>
+      <svg class="gh-logo" width="35" height="35" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path opacity="0.8" d="M20.32 0C9.1 0 0 9.1 0 20.32C0 29.3 5.82 36.94 13.9 39.64C14.92 39.82 15.3 39.2 15.3 38.67V34.66C9.64 35.87 8.47 32.05 8.47 32.05C7.54 29.72 6.18 29.19 6.18 29.19C4.28 27.93 6.31 27.96 6.31 27.96C8.41 28.11 9.5 30.15 9.5 30.15C11.33 33.37 14.23 32.44 15.31 31.92C15.5 30.58 16.05 29.66 16.66 29.13C12.13 28.6 7.38 26.87 7.38 19.13C7.38 16.93 8.15 15.14 9.4 13.74C9.15 13.2 8.47 11.18 9.63 8.4C9.63 8.4 11.35 7.82 15.26 10.21C16.93 9.73 18.73 9.49 20.52 9.48C22.31 9.49 24.1 9.73 25.78 10.21C29.68 7.82 31.4 8.4 31.4 8.4C32.57 11.18 31.88 13.2 31.64 13.74C32.89 15.14 33.65 16.93 33.65 19.13C33.65 26.89 28.88 28.59 24.34 29.11C25.1 29.77 25.76 31.07 25.76 33.04V38.67C25.76 39.2 26.14 39.83 27.18 39.64C35.24 36.93 41.04 29.3 41.04 20.32C41.04 9.1 31.94 0 20.72 0H20.32Z" fill="white"/>
+      </svg>
+    </button>
+  </section>
+
+  <!-- ===== FOOTER (y=4046, h=30) ===== -->
+  <footer class="footer">
+    <span class="footer-left">Cambridge Institute Of Technology</span>
+    <span class="footer-center">&copy; Streamline - RIFT - 2026</span>
+    <span class="footer-right">Automated CI / CD Heal</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
